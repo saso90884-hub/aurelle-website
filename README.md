@@ -2,7 +2,6 @@
 
 Aurelle is a static, multi-page jewellery website built with **HTML and CSS only**. It is the group project for **Applications of ICT**: *From Website Design to Live Website*. It turns our group's approved website plan and design into a working, publicly accessible website.
 
-**Live website:** https://saso90884-hub.github.io/aurelle-website/
 
 ---
 
